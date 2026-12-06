@@ -103,11 +103,13 @@ jobs:
           name: native-sources
           path: artifacts/src
       - name: Unit tests
-        run: dotnet test Smallarizo.slnx -c Debug
+        run: dotnet test Smallarizo.slnx -c Debug -m:1
       - name: Third-party licence list is up to date
         shell: pwsh
         run: |
-          dotnet run --project tools/Smallarizo.Tools -c Release -- licenses . "$env:RUNNER_TEMP\licenses.json"
+          dotnet build tools/Smallarizo.Tools -c Release -m:1
+          if ($LASTEXITCODE -ne 0) { throw 'tools build failed' }
+          dotnet run --project tools/Smallarizo.Tools -c Release --no-build -- licenses . "$env:RUNNER_TEMP\licenses.json"
           git diff --no-index --stat -- src/Smallarizo.App/Assets/ThirdPartyLicenses.json "$env:RUNNER_TEMP\licenses.json"
           if ($LASTEXITCODE -ne 0) { throw 'ThirdPartyLicenses.json is stale: run the licenses tool and commit the result' }
       - name: Publish (Native AOT)
@@ -118,7 +120,7 @@ jobs:
             if ($env:SMZ_VERSION -notmatch '^\d+\.\d+\.\d+$') { throw 'version must look like 1.2.3' }
             $extra = @("-p:Version=$env:SMZ_VERSION")
           }
-          dotnet publish src/Smallarizo.App -c Release -r win-x64 -o artifacts/publish/win-x64 @extra
+          dotnet publish src/Smallarizo.App -c Release -r win-x64 -o artifacts/publish/win-x64 -m:1 @extra
           if ($LASTEXITCODE -ne 0) { throw 'publish failed' }
       - name: Self test
         shell: pwsh
@@ -130,7 +132,7 @@ jobs:
       - name: No network imports, licences complete
         env:
           SMZ_REQUIRE_PUBLISH: "1"
-        run: dotnet test tests/Smallarizo.Release.Tests -c Release
+        run: dotnet test tests/Smallarizo.Release.Tests -c Release -m:1
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: smallarizo-win-x64
@@ -160,7 +162,7 @@ jobs:
             if ($env:SMZ_VERSION -notmatch '^\d+\.\d+\.\d+$') { throw 'version must look like 1.2.3' }
             $extra = @("-p:Version=$env:SMZ_VERSION")
           }
-          dotnet publish src/Smallarizo.App -c Release -r win-arm64 -o artifacts/publish/win-arm64 @extra
+          dotnet publish src/Smallarizo.App -c Release -r win-arm64 -o artifacts/publish/win-arm64 -m:1 @extra
           if ($LASTEXITCODE -ne 0) { throw 'publish failed' }
       - name: Self test
         shell: pwsh
@@ -172,7 +174,7 @@ jobs:
       - name: No network imports
         env:
           SMZ_REQUIRE_PUBLISH: "1"
-        run: dotnet test tests/Smallarizo.Release.Tests -c Release --filter "FullyQualifiedName~OfflineTests"
+        run: dotnet test tests/Smallarizo.Release.Tests -c Release -m:1 --filter "FullyQualifiedName~OfflineTests"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: smallarizo-win-arm64

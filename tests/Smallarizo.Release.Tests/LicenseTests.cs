@@ -95,10 +95,12 @@ public partial class LicenseTests
             var folder = Repo.PathOf("ThirdParty", ThirdPartyFolder(component.Name));
             Assert.True(Directory.Exists(folder), $"ThirdParty folder missing for {component.Name}");
             Assert.Equal(component.Version, File.ReadAllText(Path.Combine(folder, "VERSION")).Trim());
-            var texts = Directory.EnumerateFiles(folder).Where(f => Path.GetFileName(f) != "VERSION").Select(f => File.ReadAllText(f).Trim()).ToList();
-            foreach (var section in component.Sections) Assert.Contains(section.Text.Trim(), texts);
+            var texts = Directory.EnumerateFiles(folder).Where(f => Path.GetFileName(f) != "VERSION").Select(f => Lf(File.ReadAllText(f)).Trim()).ToList();
+            foreach (var section in component.Sections) Assert.Contains(Lf(section.Text).Trim(), texts);
         }
     }
+
+    static string Lf(string text) => text.Replace("\r\n", "\n");
 
     static string ThirdPartyFolder(string name)
     {

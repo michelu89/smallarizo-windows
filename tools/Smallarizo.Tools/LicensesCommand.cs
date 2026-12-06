@@ -94,7 +94,7 @@ static partial class LicensesCommand
             var sections = new JsonArray();
             foreach (var section in entry.Sections)
             {
-                sections.Add(new JsonObject { ["kind"] = section.Kind, ["detail"] = section.Detail, ["text"] = section.Text });
+                sections.Add(new JsonObject { ["kind"] = section.Kind, ["detail"] = section.Detail, ["text"] = Lf(section.Text) });
             }
             var copyright = new JsonArray();
             foreach (var line in entry.Copyright) copyright.Add(line);
@@ -108,7 +108,7 @@ static partial class LicensesCommand
             });
         }
         Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(outPath))!);
-        var options = new JsonSerializerOptions { WriteIndented = true, Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping };
+        var options = new JsonSerializerOptions { WriteIndented = true, NewLine = "\n", Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping };
         File.WriteAllText(outPath, array.ToJsonString(options) + "\n", new UTF8Encoding(false));
         Console.WriteLine($"{entries.Count} components written to {outPath}");
         return 0;
@@ -137,6 +137,8 @@ static partial class LicensesCommand
         string Part(string name) => Regex.Match(text, $@"#define BROTLI_VERSION_{name} (\d+)").Groups[1].Value;
         return $"{Part("MAJOR")}.{Part("MINOR")}.{Part("PATCH")}";
     }
+
+    static string Lf(string text) => text.Replace("\r\n", "\n");
 
     static string ReadText(string directory, string file) =>
         File.ReadAllText(Path.Combine(directory, file)).Replace("\r\n", "\n").Trim();
