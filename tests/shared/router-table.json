@@ -1,0 +1,43 @@
+{
+  "thresholds": {
+    "invisible": 0.985,
+    "slight": 0.95,
+    "smallestMinimum": 0.95,
+    "guardQualityLower": 0.30,
+    "guardQualityUpper": 0.95,
+    "guardIterations": 6,
+    "targetProbeQuality": 0.75,
+    "targetScaleRetries": 4
+  },
+  "goals": [
+    { "goal": "auto", "targetBytes": null, "maxLongEdge": null, "toSRGB": false },
+    { "goal": "messenger", "targetBytes": null, "maxLongEdge": 2560, "toSRGB": true },
+    { "goal": "email5MB", "targetBytes": 5000000, "maxLongEdge": null, "toSRGB": true },
+    { "goal": "portal2MB", "targetBytes": 2000000, "maxLongEdge": null, "toSRGB": true },
+    { "goal": "smallest", "targetBytes": null, "maxLongEdge": 2048, "toSRGB": true },
+    { "goal": "customSize", "targetBytes": null, "maxLongEdge": null, "toSRGB": true }
+  ],
+  "routes": [
+    { "source": "jpeg", "goal": "*", "alpha": false, "photo": true, "output": "jpeg" },
+    { "source": "heic", "goal": "auto", "alpha": false, "photo": true, "output": "jpeg", "mac": "heic" },
+    { "source": "heic", "goal": "smallest", "alpha": false, "photo": true, "output": "jpeg", "mac": "heic" },
+    { "source": "heic", "goal": "customSize", "alpha": false, "photo": true, "output": "jpeg", "mac": "heic" },
+    { "source": "heic", "goal": "messenger", "alpha": false, "photo": true, "output": "jpeg" },
+    { "source": "heic", "goal": "email5MB", "alpha": false, "photo": true, "output": "jpeg" },
+    { "source": "png", "goal": "*", "alpha": false, "photo": true, "output": "jpeg" },
+    { "source": "png", "goal": "*", "alpha": false, "photo": false, "output": "png" },
+    { "source": "png", "goal": "*", "alpha": true, "photo": true, "output": "png" },
+    { "source": "png", "goal": "*", "alpha": true, "photo": false, "output": "png" },
+    { "source": "webp", "goal": "auto", "alpha": false, "photo": true, "output": "webp" },
+    { "source": "webp", "goal": "email5MB", "alpha": false, "photo": true, "output": "jpeg" },
+    { "source": "webp", "goal": "email5MB", "alpha": true, "photo": true, "output": "webp" },
+    { "source": "tiff", "goal": "auto", "alpha": false, "photo": true, "output": "jpeg" },
+    { "source": "tiff", "goal": "auto", "alpha": false, "photo": false, "output": "png" },
+    { "source": "bmp", "goal": "auto", "alpha": true, "photo": true, "output": "png" },
+    { "source": "gif", "goal": "auto", "alpha": false, "photo": true, "output": "png" },
+    { "source": "avif", "goal": "auto", "alpha": false, "photo": true, "output": "jpeg" },
+    { "source": "jxl", "goal": "auto", "alpha": true, "photo": true, "output": "png" },
+    { "source": "pdf", "goal": "*", "alpha": false, "photo": true, "output": "pdf" },
+    { "source": "svg", "goal": "*", "alpha": false, "photo": true, "output": "svg" }
+  ]
+}

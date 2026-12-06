@@ -1,0 +1,29 @@
+<Project>
+  <PropertyGroup>
+    <SmzArch Condition="'$(SmzArch)' == '' and '$(RuntimeIdentifier)' == 'win-arm64'">arm64</SmzArch>
+    <SmzArch Condition="'$(SmzArch)' == '' and '$(RuntimeIdentifier)' == 'win-x64'">x64</SmzArch>
+    <SmzArch Condition="'$(SmzArch)' == '' and '$(Platform)' == 'ARM64'">arm64</SmzArch>
+    <SmzArch Condition="'$(SmzArch)' == '' and '$(PROCESSOR_ARCHITECTURE)' == 'ARM64'">arm64</SmzArch>
+    <SmzArch Condition="'$(SmzArch)' == ''">x64</SmzArch>
+    <SmzNativeArchDir>$(MSBuildThisFileDirectory)..\artifacts\native\$(SmzArch)\</SmzNativeArchDir>
+    <SmzLinkStatic Condition="'$(PublishAot)' == 'true' and '$(SmzLinkStatic)' == '' and Exists('$(SmzNativeArchDir)smznative_static.lib')">true</SmzLinkStatic>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(SmzLinkStatic)' != 'true' and Exists('$(SmzNativeArchDir)smznative.dll')">
+    <None Include="$(SmzNativeArchDir)smznative.dll" Link="smznative.dll" CopyToOutputDirectory="PreserveNewest" Visible="false" Condition="'$(OutputType)' != 'Library'" />
+    <None Include="$(SmzNativeArchDir)smznative.dll" Link="smznative.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Never" Visible="false" Condition="'$(OutputType)' == 'Library'" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(SmzLinkStatic)' == 'true'">
+    <DirectPInvoke Include="smznative" />
+    <NativeLibrary Include="$(SmzNativeArchDir)smznative_static.lib" />
+    <NativeLibrary Include="ntdll.lib;userenv.lib;bcrypt.lib;advapi32.lib" />
+  </ItemGroup>
+  <Target Name="SmzStaticLibraries" BeforeTargets="LinkNative;SetupOSSpecificProps" Condition="'$(SmzLinkStatic)' == 'true'">
+    <ReadLinesFromFile File="$(SmzNativeArchDir)static-libs.txt">
+      <Output TaskParameter="Lines" ItemName="SmzStaticLine" />
+    </ReadLinesFromFile>
+    <ItemGroup>
+      <SmzStaticName Include="@(SmzStaticLine->'%(Filename)%(Extension)')" />
+      <NativeLibrary Include="@(SmzStaticName->'$(SmzNativeArchDir)deps\lib\%(Identity)')" />
+    </ItemGroup>
+  </Target>
+</Project>

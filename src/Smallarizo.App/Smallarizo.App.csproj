@@ -1,0 +1,50 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>$(WindowsTarget)</TargetFramework>
+    <TargetPlatformMinVersion>10.0.26100.0</TargetPlatformMinVersion>
+    <SupportedOSPlatformVersion>10.0.26100.0</SupportedOSPlatformVersion>
+    <RootNamespace>Smallarizo.App</RootNamespace>
+    <AssemblyName>Smallarizo</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <UseWinUI>true</UseWinUI>
+    <WindowsPackageType>None</WindowsPackageType>
+    <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
+    <SelfContained>true</SelfContained>
+    <RuntimeIdentifiers>win-x64;win-arm64</RuntimeIdentifiers>
+    <RuntimeIdentifier Condition="'$(RuntimeIdentifier)' == '' and '$(PROCESSOR_ARCHITECTURE)' == 'ARM64'">win-arm64</RuntimeIdentifier>
+    <RuntimeIdentifier Condition="'$(RuntimeIdentifier)' == ''">win-x64</RuntimeIdentifier>
+    <Platforms>x64;ARM64</Platforms>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>enable</Nullable>
+    <EnableMsixTooling>true</EnableMsixTooling>
+    <PublishAot>true</PublishAot>
+    <IsAotCompatible>true</IsAotCompatible>
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <UseSystemResourceKeys>false</UseSystemResourceKeys>
+    <XmlResolverIsNetworkingEnabledByDefault>false</XmlResolverIsNetworkingEnabledByDefault>
+    <ApplicationIcon>Assets\Smallarizo.ico</ApplicationIcon>
+    <DefaultLanguage>en-US</DefaultLanguage>
+    <DefineConstants>$(DefineConstants);DISABLE_XAML_GENERATED_MAIN</DefineConstants>
+    <DefineConstants Condition="'$(Configuration)' == 'Debug' or '$(SmzDiagnostics)' == 'true'">$(DefineConstants);SMZ_DIAGNOSTICS</DefineConstants>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.WindowsAppSDK.WinUI" Version="2.7.0" />
+    <PackageReference Include="Microsoft.WindowsAppSDK.Foundation" Version="2.7.0" />
+    <PackageReference Include="Microsoft.Windows.CsWin32" Version="0.3.371" PrivateAssets="all" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Smallarizo.Storage\Smallarizo.Storage.csproj" />
+    <ProjectReference Include="..\Smallarizo.Shell\Smallarizo.Shell.csproj" AdditionalProperties="SmzShellArch=$(RuntimeIdentifier)" />
+  </ItemGroup>
+  <Import Project="..\..\native\SmzNative.targets" />
+  <ItemGroup>
+    <Content Include="Assets\TrayLight.ico" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Assets\TrayDark.ico" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Assets\Smallarizo.ico" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Assets\ThirdPartyLicenses.json" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\LICENSE" Link="Assets\License.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

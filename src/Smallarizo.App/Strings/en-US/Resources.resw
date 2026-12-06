@@ -1,0 +1,942 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="s006d90d0a514e302" xml:space="preserve">
+    <value>Saved as {0}, scaled to {1} px</value>
+  </data>
+  <data name="s0081ec8478cd2ea3" xml:space="preserve">
+    <value>Fixed target size</value>
+  </data>
+  <data name="s00a84204340a1db4" xml:space="preserve">
+    <value>Selected</value>
+  </data>
+  <data name="s0129c3e5805b42a8" xml:space="preserve">
+    <value>The log contains no file contents and never leaves this PC.</value>
+  </data>
+  <data name="s027ea2b7e9060a27" xml:space="preserve">
+    <value>Save to folder</value>
+  </data>
+  <data name="s0379fc73608ab971" xml:space="preserve">
+    <value>Done</value>
+  </data>
+  <data name="s03e9da732e7e5c9e" xml:space="preserve">
+    <value>Multi-page TIFF – left unchanged</value>
+  </data>
+  <data name="s042889131a2576df" xml:space="preserve">
+    <value>Animated images: only the first frame goes into the PDF.</value>
+  </data>
+  <data name="s0487f33d9ddaabde" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="s04f7e29f5cb72f6d" xml:space="preserve">
+    <value>The screenshot folder cannot be watched – automatic offering has been turned off.</value>
+  </data>
+  <data name="s053eb0faa840f68a" xml:space="preserve">
+    <value>Share with other apps</value>
+  </data>
+  <data name="s0586c6db55ce141c" xml:space="preserve">
+    <value>Restart now</value>
+  </data>
+  <data name="s06cb3212e3694970" xml:space="preserve">
+    <value>Note: the new PDF has no password.</value>
+  </data>
+  <data name="s06f6c6f99db6b552" xml:space="preserve">
+    <value>Original</value>
+  </data>
+  <data name="s0735c5891fb60bd1" xml:space="preserve">
+    <value>The originals are combined and then compressed once.</value>
+  </data>
+  <data name="s0830c4f924915760" xml:space="preserve">
+    <value>Also next to each original, with “-small” in the name.</value>
+  </data>
+  <data name="s096263a230436896" xml:space="preserve">
+    <value>Quality: {0}</value>
+  </data>
+  <data name="s0a5ac42b062ba021" xml:space="preserve">
+    <value>Converted from {0} to {1}: {2}</value>
+  </data>
+  <data name="s0b6fd55fff35ee8f" xml:space="preserve">
+    <value>{0} of {1} done</value>
+  </data>
+  <data name="s0bc7767b4f04351f" xml:space="preserve">
+    <value>New email with the files</value>
+  </data>
+  <data name="s0d063c9cc20fa6cd" xml:space="preserve">
+    <value>“{0}” is password protected</value>
+  </data>
+  <data name="s0d1f1d89cd534ddd" xml:space="preserve">
+    <value>This version uses Apple system frameworks only.</value>
+  </data>
+  <data name="s0d5f0f5040cf6e4f" xml:space="preserve">
+    <value>Open at login</value>
+  </data>
+  <data name="s0d8276f0f88e603b" xml:space="preserve">
+    <value>100%</value>
+  </data>
+  <data name="s0d8c0f866f07fd7b" xml:space="preserve">
+    <value>JPEG so every mail app can open it</value>
+  </data>
+  <data name="s0df25e1f09aec511" xml:space="preserve">
+    <value>Note: bookmarks of the original PDFs are not included.</value>
+  </data>
+  <data name="s0f613cc62a81c14c" xml:space="preserve">
+    <value>All done</value>
+  </data>
+  <data name="s0fc0ddab2bc0f40b" xml:space="preserve">
+    <value>Choose folders…</value>
+  </data>
+  <data name="s10799591023bc933" xml:space="preserve">
+    <value>Password-protected PDFs: the new PDF has no password.</value>
+  </data>
+  <data name="s115cc8b58c39dbd6" xml:space="preserve">
+    <value>{0} saved</value>
+  </data>
+  <data name="s118f6d16361c09d9" xml:space="preserve">
+    <value>Drag out: all files at once</value>
+  </data>
+  <data name="s12590ddbcecc8eff" xml:space="preserve">
+    <value>Create PDF</value>
+  </data>
+  <data name="s13e30b341aec3efa" xml:space="preserve">
+    <value>No results for “{0}”</value>
+  </data>
+  <data name="s1475427de362b336" xml:space="preserve">
+    <value>Page {0} of {1}</value>
+  </data>
+  <data name="s14a11f476eb578f5" xml:space="preserve">
+    <value>Restart Smallarizo?</value>
+  </data>
+  <data name="s14bec4678c4e60cc" xml:space="preserve">
+    <value>Restart</value>
+  </data>
+  <data name="s166bd56d19670a72" xml:space="preserve">
+    <value>Zoom</value>
+  </data>
+  <data name="s17597a8bb4810524" xml:space="preserve">
+    <value>License</value>
+  </data>
+  <data name="s17ea5197a736908e" xml:space="preserve">
+    <value>Clear history</value>
+  </data>
+  <data name="s183e390b358c0f28" xml:space="preserve">
+    <value>200%</value>
+  </data>
+  <data name="s18c7b1bad54baa82" xml:space="preserve">
+    <value>Combine into one PDF</value>
+  </data>
+  <data name="s192a37bbfda1128a" xml:space="preserve">
+    <value>Copy (⌘C)</value>
+  </data>
+  <data name="s1bb9cee9e2467c41" xml:space="preserve">
+    <value>No images or PDFs selected.</value>
+  </data>
+  <data name="s1c1b1c9ed52b9914" xml:space="preserve">
+    <value>Settings…</value>
+  </data>
+  <data name="s1d43568482b96f1a" xml:space="preserve">
+    <value>Smallarizo – open or close the drop area</value>
+  </data>
+  <data name="s1edbf79a96bdf1f3" xml:space="preserve">
+    <value>Will be saved as WebP</value>
+  </data>
+  <data name="s1f7698c061c208c9" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="s1fdeb99131a2e61e" xml:space="preserve">
+    <value>Email (under 5 MB)</value>
+  </data>
+  <data name="s21170e51588dfbdd" xml:space="preserve">
+    <value>No third-party libraries</value>
+  </data>
+  <data name="s211d5cbd06eb6fd0" xml:space="preserve">
+    <value>Choose images or PDFs, then pick a goal</value>
+  </data>
+  <data name="s21b06c38fc4164db" xml:space="preserve">
+    <value>Advanced</value>
+  </data>
+  <data name="s223fb87d0faf781d" xml:space="preserve">
+    <value>Format not supported</value>
+  </data>
+  <data name="s22e0052ca230e585" xml:space="preserve">
+    <value>Photo without transparency, so JPEG</value>
+  </data>
+  <data name="s23ff50ecb3e5acf9" xml:space="preserve">
+    <value>As good as possible up to {0}</value>
+  </data>
+  <data name="s2519f3da56a24896" xml:space="preserve">
+    <value>Password protected</value>
+  </data>
+  <data name="s2822d3f4c0b1625f" xml:space="preserve">
+    <value>Open results will be closed. They stay in the history for 24 hours.</value>
+  </data>
+  <data name="s2a0d003a77fb08da" xml:space="preserve">
+    <value>Shrink images</value>
+  </data>
+  <data name="s2a77fde9740f8023" xml:space="preserve">
+    <value>JPEG</value>
+  </data>
+  <data name="s2b0f402dbcac7398" xml:space="preserve">
+    <value>Attach as they are</value>
+  </data>
+  <data name="s2b3c078f54ec64de" xml:space="preserve">
+    <value>Shrink to 5 MB for email</value>
+  </data>
+  <data name="s2bf0a21d12f34684" xml:space="preserve">
+    <value>Keep ready to drag out only</value>
+  </data>
+  <data name="s2c613f55190525c2" xml:space="preserve">
+    <value>File type not supported</value>
+  </data>
+  <data name="s2ceb11be2290bb1b" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="s2df075aface0dab8" xml:space="preserve">
+    <value>Share</value>
+  </data>
+  <data name="s2f3bc00fab244d9f" xml:space="preserve">
+    <value>Picks the smallest suitable format. TIFF and BMP become PNG or JPEG.</value>
+  </data>
+  <data name="s2f736748a88511a4" xml:space="preserve">
+    <value>{0} not reachable – as small as possible</value>
+  </data>
+  <data name="s302cbb19bf9a174a" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="s308f7b94b7b0c211" xml:space="preserve">
+    <value>For SVG there is only “Automatic”: the graphic is cleaned up and stays perfectly sharp.</value>
+  </data>
+  <data name="s3121f0e163c29ad2" xml:space="preserve">
+    <value>For sending</value>
+  </data>
+  <data name="s335687fa92c0c52a" xml:space="preserve">
+    <value>TIFF</value>
+  </data>
+  <data name="s3486a5b68f7f88e2" xml:space="preserve">
+    <value>Keep original format</value>
+  </data>
+  <data name="s35129ac98333a943" xml:space="preserve">
+    <value>{0} kept – WebP would be larger</value>
+  </data>
+  <data name="s365fe009ead4d0c3" xml:space="preserve">
+    <value>All files as one PDF – you choose order and size next.</value>
+  </data>
+  <data name="s366991b9c9287765" xml:space="preserve">
+    <value>Right</value>
+  </data>
+  <data name="s3687049d1af562c4" xml:space="preserve">
+    <value>Copy</value>
+  </data>
+  <data name="s386e72f65fe9116c" xml:space="preserve">
+    <value>Main screen</value>
+  </data>
+  <data name="s38dbc9af066e67c3" xml:space="preserve">
+    <value>Change…</value>
+  </data>
+  <data name="s3a010e048b0c765f" xml:space="preserve">
+    <value>The files could not be combined.</value>
+  </data>
+  <data name="s3b076abc7f3cb4b5" xml:space="preserve">
+    <value>Ctrl+Alt+Shift+K</value>
+  </data>
+  <data name="s3bb786d3b55ba37c" xml:space="preserve">
+    <value>Cancelled</value>
+  </data>
+  <data name="s3dfaa096cd797f46" xml:space="preserve">
+    <value>Smallarizo saves the shrunk files into this folder.</value>
+  </data>
+  <data name="s3dfd8bd0e04f163e" xml:space="preserve">
+    <value>Not enough free disk space for these files.</value>
+  </data>
+  <data name="s3e580ea1a4033a1e" xml:space="preserve">
+    <value>Use better quality ({0})</value>
+  </data>
+  <data name="s3f2c6a78fa36a425" xml:space="preserve">
+    <value>Destination folder</value>
+  </data>
+  <data name="s401e91c760e3771c" xml:space="preserve">
+    <value>Loupe</value>
+  </data>
+  <data name="s410e35cc8e432aa1" xml:space="preserve">
+    <value>The clipboard contains no image and no file.</value>
+  </data>
+  <data name="s420d2acfb81b3fb6" xml:space="preserve">
+    <value>GIF will be saved as PNG</value>
+  </data>
+  <data name="s43c54f788d1246cf" xml:space="preserve">
+    <value>Clearly visible</value>
+  </data>
+  <data name="s45156213b0fb2396" xml:space="preserve">
+    <value>Quit</value>
+  </data>
+  <data name="s4535f519744108bf" xml:space="preserve">
+    <value>Output format</value>
+  </data>
+  <data name="s45e614a282605bff" xml:space="preserve">
+    <value>The result for “{0}” could not be saved.</value>
+  </data>
+  <data name="s4616fdc48b092f86" xml:space="preserve">
+    <value>Divider</value>
+  </data>
+  <data name="s4771f3fde5e3679e" xml:space="preserve">
+    <value>Change in System Settings …</value>
+  </data>
+  <data name="s4774fd350f753685" xml:space="preserve">
+    <value>Choose folders with images or PDFs, then pick a goal</value>
+  </data>
+  <data name="s48d78afb300606ab" xml:space="preserve">
+    <value>Tiny</value>
+  </data>
+  <data name="s494eacc4956140dc" xml:space="preserve">
+    <value>Notice (NOTICE)</value>
+  </data>
+  <data name="s49c9685f06c9628c" xml:space="preserve">
+    <value>Drags all files out at once.</value>
+  </data>
+  <data name="s4b480f8b18374fb4" xml:space="preserve">
+    <value>Smallarizo needs one-time access to this folder to save compressed files next to the originals.</value>
+  </data>
+  <data name="s4b9c2a37ce2547d6" xml:space="preserve">
+    <value>File format</value>
+  </data>
+  <data name="s4de1fd274c25b4ef" xml:space="preserve">
+    <value>Keyboard shortcut for the drop zone</value>
+  </data>
+  <data name="s4ea0f21fc2a338a1" xml:space="preserve">
+    <value>Move up</value>
+  </data>
+  <data name="s5072e94af5b11146" xml:space="preserve">
+    <value>Click: before/after · Drag out to share · ⌥-click: loupe with zoom · Space: Quick Look</value>
+  </data>
+  <data name="s518f6b11f37d0b52" xml:space="preserve">
+    <value>Animated GIF</value>
+  </data>
+  <data name="s51e357a439c331e9" xml:space="preserve">
+    <value>Show in Finder</value>
+  </data>
+  <data name="s5302397ac9fa7c50" xml:space="preserve">
+    <value>Nothing compressed yet. Results from the last 24 hours appear here.</value>
+  </data>
+  <data name="s54206077e1e80aea" xml:space="preserve">
+    <value>Automatic (recommended)</value>
+  </data>
+  <data name="s542ffff558768ea3" xml:space="preserve">
+    <value>Next page</value>
+  </data>
+  <data name="s54913945d8a8b5cb" xml:space="preserve">
+    <value>If a file is not in an allowed folder, Smallarizo asks once.</value>
+  </data>
+  <data name="s549db8642fb7b5c0" xml:space="preserve">
+    <value>Filled into the new email when you press “Email” below a result.</value>
+  </data>
+  <data name="s54ce876a76c0436f" xml:space="preserve">
+    <value>Save location</value>
+  </data>
+  <data name="s56864447e17d2edf" xml:space="preserve">
+    <value>New screenshots: offer at the edge</value>
+  </data>
+  <data name="s57004957d03e0ba0" xml:space="preserve">
+    <value>Before/after comparison</value>
+  </data>
+  <data name="s589a38591ceb80b7" xml:space="preserve">
+    <value>No access to the folder – the result is ready to drag out only.</value>
+  </data>
+  <data name="s591c66f64c1e5cf1" xml:space="preserve">
+    <value>Drop area and handle appear on the screen where you drag.</value>
+  </data>
+  <data name="s5b6a1140834aa043" xml:space="preserve">
+    <value>Previous page</value>
+  </data>
+  <data name="s5b7be09de66bbec9" xml:space="preserve">
+    <value>SVG cleaned up – stays perfectly sharp</value>
+  </data>
+  <data name="s5bcc306a269860d0" xml:space="preserve">
+    <value>Turned off in Windows Settings under Apps &gt; Startup.</value>
+  </data>
+  <data name="s5d2ea540884f0369" xml:space="preserve">
+    <value>Keep file format</value>
+  </data>
+  <data name="s5d929ff1619ac0c9" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="s5e76a77c7ce8351b" xml:space="preserve">
+    <value>This is how much space Smallarizo has saved you so far.</value>
+  </data>
+  <data name="s5e8250fb85d64c23" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="s5fa7592910be30da" xml:space="preserve">
+    <value>Compression failed</value>
+  </data>
+  <data name="s5ffc020356aabcab" xml:space="preserve">
+    <value>Drag into another app to share.</value>
+  </data>
+  <data name="s60de4a2ab0305e6f" xml:space="preserve">
+    <value>Wrong password</value>
+  </data>
+  <data name="s61b66005f11723e2" xml:space="preserve">
+    <value>Smallarizo works completely offline. Your images never leave this Mac, and your originals are never changed, moved or deleted.</value>
+  </data>
+  <data name="s64a26c99b0e2b581" xml:space="preserve">
+    <value>Or drag the file out</value>
+  </data>
+  <data name="s657ef377559155f7" xml:space="preserve">
+    <value>Smallarizo: drag images or PDFs here · Click: open or close</value>
+  </data>
+  <data name="s658f25ee7d04653f" xml:space="preserve">
+    <value>The result for “{0}” was damaged and was not saved.</value>
+  </data>
+  <data name="s670111a77a6c6e0e" xml:space="preserve">
+    <value>Saved as {0}</value>
+  </data>
+  <data name="s680ae0021b5a12b3" xml:space="preserve">
+    <value>WebP</value>
+  </data>
+  <data name="s6a2d0eb32971615c" xml:space="preserve">
+    <value>Signed PDF – left unchanged</value>
+  </data>
+  <data name="s6a8265d9254648da" xml:space="preserve">
+    <value>A slim handle shows where the drop area slides out. Clicking it opens or closes it.</value>
+  </data>
+  <data name="s6b882818bffa128c" xml:space="preserve">
+    <value>Shrink with Smallarizo</value>
+  </data>
+  <data name="s6beb2b93bbc2f811" xml:space="preserve">
+    <value>Wrong password for “{0}”</value>
+  </data>
+  <data name="s6d02dc19e21eb49c" xml:space="preserve">
+    <value>Top</value>
+  </data>
+  <data name="s6d04056ed2c43458" xml:space="preserve">
+    <value>Smallarizo works completely offline. Your images never leave this PC, and your originals are never changed, moved or deleted.</value>
+  </data>
+  <data name="s6d1ca0a0b6b64a9b" xml:space="preserve">
+    <value>Shrinks images with Smallarizo – completely offline, originals stay untouched.</value>
+  </data>
+  <data name="s6dff552369190a04" xml:space="preserve">
+    <value>Choose folder</value>
+  </data>
+  <data name="s6f20f5b0133f0b7c" xml:space="preserve">
+    <value>Click: before/after · Drag out to share · Alt+click: loupe with zoom · Space: preview</value>
+  </data>
+  <data name="s73c6c2683d358082" xml:space="preserve">
+    <value>PNG with transparency</value>
+  </data>
+  <data name="s744d993d03f29851" xml:space="preserve">
+    <value>Screen</value>
+  </data>
+  <data name="s7582a6273577e9c6" xml:space="preserve">
+    <value>Show in Explorer</value>
+  </data>
+  <data name="s75946fc7c0a1fa35" xml:space="preserve">
+    <value>{0} files ready</value>
+  </data>
+  <data name="s75946fc7c0a1fa35_one" xml:space="preserve">
+    <value>{0} file ready</value>
+  </data>
+  <data name="s768c007832c68cb2" xml:space="preserve">
+    <value>Saved in “{0}”</value>
+  </data>
+  <data name="s769730af47aae302" xml:space="preserve">
+    <value>Drop area and handle stay on the main screen.</value>
+  </data>
+  <data name="s771a6d0d1ed1934c" xml:space="preserve">
+    <value>For this image WebP is larger at the same quality, so it stays {0}.</value>
+  </data>
+  <data name="s782ec84d3b4dae2c" xml:space="preserve">
+    <value>Where does your Mac save screenshots? Smallarizo offers new screenshots from this folder for shrinking.</value>
+  </data>
+  <data name="s78673a3539cb1915" xml:space="preserve">
+    <value>Top left</value>
+  </data>
+  <data name="s78789724e789221c" xml:space="preserve">
+    <value>Size</value>
+  </data>
+  <data name="s7902942bc692405a" xml:space="preserve">
+    <value>Ctrl+Alt+S</value>
+  </data>
+  <data name="s7937f2746caa738e" xml:space="preserve">
+    <value>Fit to size</value>
+  </data>
+  <data name="s7a893bc5c8b8d4d5" xml:space="preserve">
+    <value>No destination folder chosen – the result is ready to drag out only.</value>
+  </data>
+  <data name="s7a9175b93a90cac1" xml:space="preserve">
+    <value>History (24 hours)</value>
+  </data>
+  <data name="s7c11d3d1ecf9f2ec" xml:space="preserve">
+    <value>⌘V pastes an image from the clipboard</value>
+  </data>
+  <data name="s7c54f95c59141594" xml:space="preserve">
+    <value>Compare</value>
+  </data>
+  <data name="s80a5a6647d203955" xml:space="preserve">
+    <value>Select a component</value>
+  </data>
+  <data name="s80af3a381c4d08a3" xml:space="preserve">
+    <value>Slightly visible</value>
+  </data>
+  <data name="s813b103497193d6b" xml:space="preserve">
+    <value>Open-source licences</value>
+  </data>
+  <data name="s81d3f6e372a9019c" xml:space="preserve">
+    <value>Required notice</value>
+  </data>
+  <data name="s82ee356129df47ec" xml:space="preserve">
+    <value>Results are deleted after 24 hours; the folder stays under 2 GB.</value>
+  </data>
+  <data name="s84126fa92f00b4ef" xml:space="preserve">
+    <value>just now</value>
+  </data>
+  <data name="s8473111212411118" xml:space="preserve">
+    <value>Custom size for “Fit to size”</value>
+  </data>
+  <data name="s8579b74fcd821fe4" xml:space="preserve">
+    <value>Takes effect after Smallarizo restarts.</value>
+  </data>
+  <data name="s85b7d98c8a0f314c" xml:space="preserve">
+    <value>Note: the digital signature is no longer valid.</value>
+  </data>
+  <data name="s85f3a286830b1143" xml:space="preserve">
+    <value>{0} will be saved as PNG or JPEG</value>
+  </data>
+  <data name="s8669fdd62f300dc2" xml:space="preserve">
+    <value>Drop here</value>
+  </data>
+  <data name="s86f21966da5c99bb" xml:space="preserve">
+    <value>Downloading from the cloud</value>
+  </data>
+  <data name="s870528e4b8e9d56b" xml:space="preserve">
+    <value>A new email could not be opened – choose your mail app in the share menu or drag the files into an email.</value>
+  </data>
+  <data name="s8782edf93208009d" xml:space="preserve">
+    <value>Save next to the original (-small)</value>
+  </data>
+  <data name="s8792dd4bbe06a0fe" xml:space="preserve">
+    <value>Image – becomes one page</value>
+  </data>
+  <data name="s88115fe5422d5c0e" xml:space="preserve">
+    <value>Now fits in {0}</value>
+  </data>
+  <data name="s890e983a7be64da4" xml:space="preserve">
+    <value>Result</value>
+  </data>
+  <data name="s8971c910d1a93916" xml:space="preserve">
+    <value>Bundled library {0}</value>
+  </data>
+  <data name="s8aed4dc9cfa61ade" xml:space="preserve">
+    <value>View original and result side by side</value>
+  </data>
+  <data name="s8d3aaf19f3adfd1c" xml:space="preserve">
+    <value>PNG</value>
+  </data>
+  <data name="s8e40694405c3a7d5" xml:space="preserve">
+    <value>Was already under {0} – only optimised slightly</value>
+  </data>
+  <data name="s8e7a0b1a6ad16209" xml:space="preserve">
+    <value>Makes images and PDFs smaller, completely offline.</value>
+  </data>
+  <data name="s8e8c0bf95661ee79" xml:space="preserve">
+    <value>With the mouse</value>
+  </data>
+  <data name="s930d85ca75d0509b" xml:space="preserve">
+    <value>Zoom to 100 % or 200 % with the loupe</value>
+  </data>
+  <data name="s932a91528b186555" xml:space="preserve">
+    <value>Size limit in MB</value>
+  </data>
+  <data name="s93e399e10f42eeea" xml:space="preserve">
+    <value>Change in Windows Settings …</value>
+  </data>
+  <data name="s9405a498e94fb214" xml:space="preserve">
+    <value>Drop area and handle appear on the screen where you last used them.</value>
+  </data>
+  <data name="s9434ea90b6fee97d" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="s96f80b6dd442bfb1" xml:space="preserve">
+    <value>Already optimal</value>
+  </data>
+  <data name="s974b315edca91db0" xml:space="preserve">
+    <value>Looks like the original</value>
+  </data>
+  <data name="s9897cc7100ba1d37" xml:space="preserve">
+    <value>Converted losslessly, much smaller</value>
+  </data>
+  <data name="s98a13b15dea5bce2" xml:space="preserve">
+    <value>Page order – drag or use the arrows to change it.</value>
+  </data>
+  <data name="s98ff56b278a3ecd0" xml:space="preserve">
+    <value>Choose folder…</value>
+  </data>
+  <data name="s9a57453f4773cd18" xml:space="preserve">
+    <value>Release to shrink</value>
+  </data>
+  <data name="s9b06c4e811ab3251" xml:space="preserve">
+    <value>Your mail app supports new emails with attachments.</value>
+  </data>
+  <data name="s9c84d7b6629037bc" xml:space="preserve">
+    <value>Delete results now</value>
+  </data>
+  <data name="s9e701dd27fff3870" xml:space="preserve">
+    <value>PNG because the image has transparency or is a graphic</value>
+  </data>
+  <data name="s9f94e88d54481a46" xml:space="preserve">
+    <value>Show log</value>
+  </data>
+  <data name="s9fedbc7721fe5ec0" xml:space="preserve">
+    <value>{0} in total – too large for many mailboxes.</value>
+  </data>
+  <data name="sa01cd0592f18ba14" xml:space="preserve">
+    <value>Add folder…</value>
+  </data>
+  <data name="sa1757bedaa0763a0" xml:space="preserve">
+    <value>{0} hr. ago</value>
+  </data>
+  <data name="sa1757bedaa0763a0_one" xml:space="preserve">
+    <value>{0} hr. ago</value>
+  </data>
+  <data name="sa1b53331aec14f17" xml:space="preserve">
+    <value>⌃⌥ Space</value>
+  </data>
+  <data name="sa27ffcd4aa438690" xml:space="preserve">
+    <value>Allow access</value>
+  </data>
+  <data name="sa32772996135b765" xml:space="preserve">
+    <value>Save as WebP for websites</value>
+  </data>
+  <data name="sa37fa89314babb4c" xml:space="preserve">
+    <value>As soon as you drag an image, PDF or folder to the handle, the drop area slides out at the chosen position. Other files don&apos;t trigger it.</value>
+  </data>
+  <data name="sa5c371b4bb75e590" xml:space="preserve">
+    <value>Left</value>
+  </data>
+  <data name="sa5db5395d86f2da0" xml:space="preserve">
+    <value>Smallest files for websites. Not every app opens WebP.</value>
+  </data>
+  <data name="sa65e1481854aee34" xml:space="preserve">
+    <value>Set your own size in Settings under “Saving”.</value>
+  </data>
+  <data name="sa709328de9b17287" xml:space="preserve">
+    <value>Back to {0} ({1})</value>
+  </data>
+  <data name="sa722f94647bcfb47" xml:space="preserve">
+    <value>Size limit</value>
+  </data>
+  <data name="sa910d8af98a35bcd" xml:space="preserve">
+    <value>Much smaller, visibly softer</value>
+  </data>
+  <data name="saa08664a7ded08fb" xml:space="preserve">
+    <value>{0}, custom size</value>
+  </data>
+  <data name="saaa4ddfeb1838c07" xml:space="preserve">
+    <value>Downloading from iCloud</value>
+  </data>
+  <data name="sab2a3738dd213049" xml:space="preserve">
+    <value>The file could not be read</value>
+  </data>
+  <data name="sab443fb9560b70b5" xml:space="preserve">
+    <value>The screenshot folder was moved or deleted – automatic offering has been turned off.</value>
+  </data>
+  <data name="sab9d7f00e8859a19" xml:space="preserve">
+    <value>✎ custom size – change it in Settings</value>
+  </data>
+  <data name="sada5cb5ff2da6832" xml:space="preserve">
+    <value>Same as system</value>
+  </data>
+  <data name="saef6e1f1cc5504e5" xml:space="preserve">
+    <value>The keyboard shortcut is already used by another app.</value>
+  </data>
+  <data name="sb0a7e3adf4a125ee" xml:space="preserve">
+    <value>Top right</value>
+  </data>
+  <data name="sb233557012dcb328" xml:space="preserve">
+    <value>Move down</value>
+  </data>
+  <data name="sb344491771017bb3" xml:space="preserve">
+    <value>Your organisation does not allow this.</value>
+  </data>
+  <data name="sb34f86b15144fa40" xml:space="preserve">
+    <value>Not supported: {0}</value>
+  </data>
+  <data name="sb3b1a265e3bc9e4a" xml:space="preserve">
+    <value>HEIC needs the HEIF image extension from the Microsoft Store</value>
+  </data>
+  <data name="sb62b38dd5c2b03f8" xml:space="preserve">
+    <value>No suitable mail app found – “Email” opens the share dialog instead.</value>
+  </data>
+  <data name="sb68cfe8bd0e645f1" xml:space="preserve">
+    <value>Animated – left unchanged</value>
+  </data>
+  <data name="sbadd750ffa17dd13" xml:space="preserve">
+    <value>No visible difference</value>
+  </data>
+  <data name="sbbf3f4f42268e55b" xml:space="preserve">
+    <value>New screenshots are compressed with “Automatic” and briefly offered at the screen edge. The original stays unchanged. Smallarizo only reads the chosen folder for this – never the clipboard.</value>
+  </data>
+  <data name="sbec7f8d0d4c9a29d" xml:space="preserve">
+    <value>License ({0})</value>
+  </data>
+  <data name="sbed32b738d7b928a" xml:space="preserve">
+    <value>Every file keeps its format. Saves less.</value>
+  </data>
+  <data name="sbf4808a055e7aa00" xml:space="preserve">
+    <value>Choose</value>
+  </data>
+  <data name="sc079c95f47116964" xml:space="preserve">
+    <value>At most 2560 px, JPEG</value>
+  </data>
+  <data name="sc27e0098602d39d6" xml:space="preserve">
+    <value>Examples</value>
+  </data>
+  <data name="sc34a5fbb32a1bd52" xml:space="preserve">
+    <value>Note: PDF/A conformance may no longer be valid</value>
+  </data>
+  <data name="sc3ac225273c8316b" xml:space="preserve">
+    <value>General</value>
+  </data>
+  <data name="sc40ba85758f16fca" xml:space="preserve">
+    <value>Combined</value>
+  </data>
+  <data name="sc41bb15344934363" xml:space="preserve">
+    <value>Note: only the first frame of animated images.</value>
+  </data>
+  <data name="sc420f37e0d3ab496" xml:space="preserve">
+    <value>Goal</value>
+  </data>
+  <data name="sc4e51eb7f87f6212" xml:space="preserve">
+    <value>Without the handle, an invisible strip at the edge still opens the drop area when you drag files onto it.</value>
+  </data>
+  <data name="sc6c01cb9406bd8a3" xml:space="preserve">
+    <value>stays GIF</value>
+  </data>
+  <data name="sc76f24cb0ab50f6c" xml:space="preserve">
+    <value>{0} min. ago</value>
+  </data>
+  <data name="sc76f24cb0ab50f6c_one" xml:space="preserve">
+    <value>{0} min. ago</value>
+  </data>
+  <data name="sc7b2cbad7fb7ec99" xml:space="preserve">
+    <value>Choose files…</value>
+  </data>
+  <data name="sc89a15b11988fd96" xml:space="preserve">
+    <value>For upload forms</value>
+  </data>
+  <data name="sc8a42f081ec5e618" xml:space="preserve">
+    <value>As soon as you drag an image, PDF or folder, the drop area slides out at the chosen position. Other files don&apos;t trigger it.</value>
+  </data>
+  <data name="sc980855a000b76ea" xml:space="preserve">
+    <value>Bottom</value>
+  </data>
+  <data name="sca1a826088564455" xml:space="preserve">
+    <value>Results</value>
+  </data>
+  <data name="sca3dc3d760aef810" xml:space="preserve">
+    <value>Sharing is not possible right now – please drag the result out.</value>
+  </data>
+  <data name="scaed7c08f1f18e59" xml:space="preserve">
+    <value>The result could not be saved</value>
+  </data>
+  <data name="scd13d318db267f38" xml:space="preserve">
+    <value>Converted because it gets much smaller</value>
+  </data>
+  <data name="scd9ee4989cf21cc5" xml:space="preserve">
+    <value>Use smaller version ({0})</value>
+  </data>
+  <data name="scebda646150058f3" xml:space="preserve">
+    <value>Where it appears</value>
+  </data>
+  <data name="scf2672cf92b46a69" xml:space="preserve">
+    <value>Saved as WebP for websites</value>
+  </data>
+  <data name="scf38201e4a553883" xml:space="preserve">
+    <value>Lossless</value>
+  </data>
+  <data name="scfcb70f2a15eaf14" xml:space="preserve">
+    <value>Bottom right</value>
+  </data>
+  <data name="sd0ee077329c583ff" xml:space="preserve">
+    <value>Pasted image {0} at {1}</value>
+  </data>
+  <data name="sd1f44f1a8bc20e67" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="sd200028b9f6015e4" xml:space="preserve">
+    <value>Automatic</value>
+  </data>
+  <data name="sd46349df61ce7b65" xml:space="preserve">
+    <value>Show handle at the edge</value>
+  </data>
+  <data name="sd47a303eace52e66" xml:space="preserve">
+    <value>TIFF photo</value>
+  </data>
+  <data name="sd514d1d8628aa4d1" xml:space="preserve">
+    <value>Or simply drag images and PDFs to the handle at the screen edge.</value>
+  </data>
+  <data name="sd5556c6edb546ad4" xml:space="preserve">
+    <value>Also saved in</value>
+  </data>
+  <data name="sd58305363d1b7887" xml:space="preserve">
+    <value>name@example.com</value>
+  </data>
+  <data name="sd587869b58a366b6" xml:space="preserve">
+    <value>Copy (Ctrl+C)</value>
+  </data>
+  <data name="sd723308167b72bc6" xml:space="preserve">
+    <value>{0} files skipped (format not supported): {1}</value>
+  </data>
+  <data name="sd723308167b72bc6_one" xml:space="preserve">
+    <value>{0} file skipped (format not supported): {1}</value>
+  </data>
+  <data name="sd852aaab39347653" xml:space="preserve">
+    <value>Prefill recipient (optional)</value>
+  </data>
+  <data name="sd92e0fb3ee61f31a" xml:space="preserve">
+    <value>Patents (PATENTS)</value>
+  </data>
+  <data name="sd95429121d80f7f0" xml:space="preserve">
+    <value>Drop area and handle stay on the screen with the menu bar.</value>
+  </data>
+  <data name="sd992514c50afd230" xml:space="preserve">
+    <value>Saved next to the original: {0}</value>
+  </data>
+  <data name="sd9e3dad2d8fe559f" xml:space="preserve">
+    <value>PDF – pages stay as they are</value>
+  </data>
+  <data name="sdc8e7f2cf5dd00e6" xml:space="preserve">
+    <value>Screenshots</value>
+  </data>
+  <data name="sddba1eb5d79c2cdb" xml:space="preserve">
+    <value>{0} pages from {1} files</value>
+  </data>
+  <data name="sde892eabbaee78bf" xml:space="preserve">
+    <value>As good as possible up to 5 MB</value>
+  </data>
+  <data name="sdf0dba5afa342532" xml:space="preserve">
+    <value>Also next to each original, with “-klein” in the name.</value>
+  </data>
+  <data name="se0ddbd6f20aea5b9" xml:space="preserve">
+    <value>Get it in the Microsoft Store</value>
+  </data>
+  <data name="se12800c5f1972078" xml:space="preserve">
+    <value>Ctrl+V pastes an image from the clipboard</value>
+  </data>
+  <data name="se29f681ce5e83f1e" xml:space="preserve">
+    <value>Only for “Fit to size”.</value>
+  </data>
+  <data name="se3db8b206bdd2cd5" xml:space="preserve">
+    <value>Show drop zone while dragging</value>
+  </data>
+  <data name="se4f01b5bc3fef132" xml:space="preserve">
+    <value>Download from iCloud failed</value>
+  </data>
+  <data name="se614cd90559d9822" xml:space="preserve">
+    <value>Choose a goal</value>
+  </data>
+  <data name="se6be0274419e791a" xml:space="preserve">
+    <value>Compress again, but as {0}</value>
+  </data>
+  <data name="se775e94b3fa76139" xml:space="preserve">
+    <value>{0} removed</value>
+  </data>
+  <data name="se987d4bbb96f32e2" xml:space="preserve">
+    <value>Scaled to {0} px</value>
+  </data>
+  <data name="sea4f08110bb8f15d" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="seaa8f5d8c7699686" xml:space="preserve">
+    <value>The screenshot folder can no longer be reached – automatic offering has been turned off.</value>
+  </data>
+  <data name="sed0acfa8e011c4e8" xml:space="preserve">
+    <value>Still image, much smaller as PNG</value>
+  </data>
+  <data name="sed58bbf9f44f7c04" xml:space="preserve">
+    <value>Shrinking…</value>
+  </data>
+  <data name="see2fcaedf9743ec6" xml:space="preserve">
+    <value>Location</value>
+  </data>
+  <data name="sef23dd271edd4a8b" xml:space="preserve">
+    <value>Bottom left</value>
+  </data>
+  <data name="sefcf950b3cc4fc3b" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="sf021c3b7a1d18f14" xml:space="preserve">
+    <value>Size limit for “Fit to size”</value>
+  </data>
+  <data name="sf08d29b2d57b4d0e" xml:space="preserve">
+    <value>Could not be changed.</value>
+  </data>
+  <data name="sf0ad04ff945fab7e" xml:space="preserve">
+    <value>Allowed folders</value>
+  </data>
+  <data name="sf1416230ecb2421c" xml:space="preserve">
+    <value>Portal &lt; 2 MB</value>
+  </data>
+  <data name="sf1599720a704aa86" xml:space="preserve">
+    <value>Under 5 MB in total</value>
+  </data>
+  <data name="sf1d54a324fbf0f6a" xml:space="preserve">
+    <value>Download from OneDrive failed</value>
+  </data>
+  <data name="sf28c51b97d9dd3ed" xml:space="preserve">
+    <value>Signed PDFs: the digital signature is no longer valid in the new PDF.</value>
+  </data>
+  <data name="sf2a69a199c808e4c" xml:space="preserve">
+    <value>Fit</value>
+  </data>
+  <data name="sf3005f1b1f07af09" xml:space="preserve">
+    <value>Comparison – {0}</value>
+  </data>
+  <data name="sf35d6e06976625ea" xml:space="preserve">
+    <value>Then over {0}</value>
+  </data>
+  <data name="sf4122b220926be97" xml:space="preserve">
+    <value>Version</value>
+  </data>
+  <data name="sf518e3e5aee347d2" xml:space="preserve">
+    <value>WebP (or JPEG if smaller)</value>
+  </data>
+  <data name="sf59f359396914fa2" xml:space="preserve">
+    <value>Remove all</value>
+  </data>
+  <data name="sf5bd0ac09df9b171" xml:space="preserve">
+    <value>Smaller, no visible difference</value>
+  </data>
+  <data name="sf6e1665c7022a1f8" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="sf74ad22495dda213" xml:space="preserve">
+    <value>Choose images, PDFs or folders</value>
+  </data>
+  <data name="sf79331c843e1a9ef" xml:space="preserve">
+    <value>Drop images here or click to choose images.</value>
+  </data>
+  <data name="sf8c14c7b76940e65" xml:space="preserve">
+    <value>Add more</value>
+  </data>
+  <data name="sf8ce38e8c7e9d543" xml:space="preserve">
+    <value>Saving</value>
+  </data>
+  <data name="sfb2f78bc1617525e" xml:space="preserve">
+    <value>{0}. {1}</value>
+  </data>
+  <data name="sfc80efc3ada6d0fd" xml:space="preserve">
+    <value>Ctrl+Alt+Space</value>
+  </data>
+  <data name="sfc8531b2fd0f31cb" xml:space="preserve">
+    <value>Images</value>
+  </data>
+</root>

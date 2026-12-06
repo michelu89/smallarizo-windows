@@ -1,0 +1,6 @@
+rules:
+  undocumented-permissions:
+    disable: true
+  self-repository:
+    ignore:
+      - windows-release.yml:33

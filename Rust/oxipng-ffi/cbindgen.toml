@@ -1,0 +1,4 @@
+language = "C"
+include_guard = "SMZ_OXIPNG_FFI_H"
+no_includes = true
+sys_includes = ["stddef.h", "stdint.h"]

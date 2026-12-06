@@ -1,0 +1,25 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="ARM64" />
+  </Configurations>
+  <Folder Name="/src/">
+    <Project Path="src/Smallarizo.App/Smallarizo.App.csproj" />
+    <Project Path="src/Smallarizo.Core/Smallarizo.Core.csproj" />
+    <Project Path="src/Smallarizo.Imaging/Smallarizo.Imaging.csproj" />
+    <Project Path="src/Smallarizo.Pdf/Smallarizo.Pdf.csproj" />
+    <Project Path="src/Smallarizo.Shell/Smallarizo.Shell.csproj" />
+    <Project Path="src/Smallarizo.Storage/Smallarizo.Storage.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Smallarizo.Core.Tests/Smallarizo.Core.Tests.csproj" />
+    <Project Path="tests/Smallarizo.Imaging.Tests/Smallarizo.Imaging.Tests.csproj" />
+    <Project Path="tests/Smallarizo.Pdf.Tests/Smallarizo.Pdf.Tests.csproj" />
+    <Project Path="tests/Smallarizo.Release.Tests/Smallarizo.Release.Tests.csproj" />
+    <Project Path="tests/Smallarizo.Shell.Tests/Smallarizo.Shell.Tests.csproj" />
+    <Project Path="tests/Smallarizo.Storage.Tests/Smallarizo.Storage.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/Smallarizo.Tools/Smallarizo.Tools.csproj" />
+  </Folder>
+</Solution>

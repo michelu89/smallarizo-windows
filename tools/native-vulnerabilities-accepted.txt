@@ -1,0 +1,3 @@
+CVE-2026-85091 zlib: only the gz* file API is affected; no bundled library calls gzopen, gzdopen or gzwrite, Smallarizo only uses deflate and inflate streams. Remove after updating zlib past df84af25.
+OSV-2022-608 libjxl: OSS-Fuzz report from 2022 without a recorded fixed commit, so every later commit matches; the crash was in the 2022 low-memory render pipeline. Review when libjxl is updated.
+OSV-2022-725 libjxl: OSS-Fuzz report from 2022 without a recorded fixed commit, so every later commit matches; the crash was in the 2022 low-memory render pipeline. Review when libjxl is updated.

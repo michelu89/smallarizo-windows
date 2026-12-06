@@ -1,0 +1,74 @@
+name: Bug report
+description: Something does not work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Please do not attach files that contain private information.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Drag a file onto the handle at the screen edge
+        2. Choose the goal "Fit to size"
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: file-type
+    attributes:
+      label: File type involved
+      options:
+        - JPEG
+        - PNG
+        - HEIC
+        - WebP
+        - TIFF / BMP / GIF
+        - AVIF / JPEG XL
+        - SVG
+        - PDF
+        - Not file-specific
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Smallarizo version
+      description: Shown in the app under Settings → About.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: package
+    attributes:
+      label: Installed as
+      options:
+        - MSIX package
+        - Portable ZIP
+        - Built from source
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and architecture
+      description: Settings → System → About, for example "Windows 11 25H2 (build 26200), x64".
+      placeholder: "Windows 11 24H2 (build 26100), x64"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Screenshots, the log file (Settings → About → Show log) or an example file (only if it contains nothing private).
+    validations:
+      required: false

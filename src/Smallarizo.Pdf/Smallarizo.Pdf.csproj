@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>$(WindowsTarget)</TargetFramework>
+    <IsAotCompatible>true</IsAotCompatible>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <RootNamespace>Smallarizo.Pdf</RootNamespace>
+    <SupportedOSPlatformVersion>10.0.26100.0</SupportedOSPlatformVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Smallarizo.Pdf.Tests" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Smallarizo.Imaging\Smallarizo.Imaging.csproj" />
+  </ItemGroup>
+</Project>

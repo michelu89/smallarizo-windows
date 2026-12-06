@@ -1,0 +1,77 @@
+name: Windows Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version number, for example 1.2.0
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: windows-release
+  cancel-in-progress: false
+
+jobs:
+  check:
+    name: Check version
+    runs-on: windows-2025
+    steps:
+      - name: Version format
+        shell: pwsh
+        env:
+          SMZ_VERSION: ${{ inputs.version }}
+        run: |
+          if ($env:SMZ_VERSION -notmatch '^\d+\.\d+\.\d+$') { throw 'version must look like 1.2.3' }
+
+  build:
+    name: Build and test
+    needs: check
+    uses: ./.github/workflows/windows-ci.yml
+    with:
+      version: ${{ inputs.version }}
+
+  package:
+    name: MSIX bundle and portable ZIPs
+    needs: build
+    runs-on: windows-2025
+    permissions:
+      contents: write
+    env:
+      SMZ_VERSION: ${{ inputs.version }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: smallarizo-win-x64
+          path: artifacts/publish/win-x64
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: smallarizo-win-arm64
+          path: artifacts/publish/win-arm64
+      - name: Build packages
+        shell: pwsh
+        run: ./packaging/Build-Packages.ps1 -Version $env:SMZ_VERSION
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: smallarizo-${{ inputs.version }}-packages
+          path: artifacts/packages
+          retention-days: 30
+      - name: Create draft pre-release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $tag = "windows-v$env:SMZ_VERSION"
+          $notes = @"
+          Smallarizo $env:SMZ_VERSION for Windows 11 (x64 and ARM64).
+
+          These files are not signed yet. Signed MSIX and ZIP files replace them before the release is published.
+          Check the downloads against SHA256SUMS.txt.
+          "@
+          gh release create $tag --draft --prerelease --target $env:GITHUB_SHA --title "Smallarizo $env:SMZ_VERSION for Windows" --notes $notes (Get-ChildItem artifacts/packages -File).FullName
