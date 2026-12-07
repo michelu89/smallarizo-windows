@@ -31,6 +31,9 @@ jobs:
     name: Build and test
     needs: check
     uses: ./.github/workflows/windows-ci.yml
+    permissions:
+      contents: read
+      security-events: write
     with:
       version: ${{ inputs.version }}
 
