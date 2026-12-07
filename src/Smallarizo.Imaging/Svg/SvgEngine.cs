@@ -14,33 +14,24 @@ public sealed class SvgEngine : ICompressionEngine
     public async Task<CompressionOutput> CompressAsync(Job job, Action<double> progress, Action<int, int> pages, CancellationToken cancellation)
     {
         progress(0.05);
-        byte[] original;
-        try
-        {
-            original = await File.ReadAllBytesAsync(job.SourcePath, cancellation).ConfigureAwait(false);
-        }
-        catch (IOException)
-        {
-            throw new CompressionException(CompressionError.Unreadable);
-        }
-        var unchanged = new CompressionOutput(original, ImageKind.Svg, PassThroughReason.AlreadyOptimal);
+        var original = await RawPassThrough.ReadOriginal(job.SourcePath).ConfigureAwait(false);
+        var unchanged = ResultVerdict.Judge(job, new CompressionOutput(original, ImageKind.Svg, PassThroughReason.AlreadyOptimal), RawPassThrough.Instance);
         var minified = SvgMinifier.Minify(original);
         if (minified == null || minified.Length >= original.Length)
         {
             progress(1);
-            return unchanged;
+            return await unchanged.ConfigureAwait(false);
         }
         progress(0.5);
         var similarity = await Task.Run(() => Similarity(original, minified), cancellation).ConfigureAwait(false);
         if (similarity is not >= RequiredSimilarity)
         {
             progress(1);
-            return unchanged;
+            return await unchanged.ConfigureAwait(false);
         }
         progress(1);
-        var missed = job.ByteBudget is { } budget && minified.Length > budget;
-        return new CompressionOutput(minified, ImageKind.Svg, ssim: similarity, missedTarget: missed,
-            level: similarity >= 0.9999 ? QualityLevel.Lossless : QualityLevel.NoVisibleDifference);
+        return await ResultVerdict.Judge(job, new CompressionOutput(minified, ImageKind.Svg, ssim: similarity,
+            level: similarity >= 0.9999 ? QualityLevel.Lossless : QualityLevel.NoVisibleDifference), RawPassThrough.Instance).ConfigureAwait(false);
     }
 
     public static double? Similarity(byte[] a, byte[] b)

@@ -210,4 +210,11 @@ public unsafe partial class DataObjectReaderTests
         var fake = new FakeDataObject(new() { [(descriptor, -1)] = Descriptor("notes.txt", "archive.zip") }, false);
         Assert.False(Read(fake, withData: false).IsSupported());
     }
+
+    [Fact]
+    public void AShortBitmapIsRefused()
+    {
+        Assert.Null(DataObjectReader.DibToBmp(new byte[12]));
+        Assert.NotNull(DataObjectReader.DibToBmp(new byte[40]));
+    }
 }

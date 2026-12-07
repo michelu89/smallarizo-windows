@@ -34,18 +34,22 @@ sealed class FakeEngine(IReadOnlySet<ImageKind>? kinds = null, TimeSpan? delay =
     }
 }
 
-sealed class MemoryStore : IResultStoring
+sealed class MemoryStore(int? failAt = null) : IResultStoring
 {
     readonly ConcurrentDictionary<string, byte[]> stored = new();
+    int calls;
 
     public int Count => stored.Count;
 
     public string Store(byte[] data, string sourcePath, ImageKind kind)
     {
+        if (Interlocked.Increment(ref calls) == failAt) throw new IOException("full");
         var path = $"/memory/{Guid.NewGuid()}/{Path.GetFileName(sourcePath)}";
         stored[path] = data;
         return path;
     }
+
+    public bool Remove(string result) => stored.TryRemove(result, out _);
 }
 
 sealed class FakeProbe(int width = 100, int height = 50) : IMediaProbe

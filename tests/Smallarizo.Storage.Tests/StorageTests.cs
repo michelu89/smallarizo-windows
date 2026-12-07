@@ -216,6 +216,7 @@ public sealed class StorageTests
             HistoryEntry.From(Result(Path.Combine(folder, "gone.jpg")), Goal.Auto),
         ]);
         Assert.Single(store.Entries());
+        store.Flush();
         Assert.Single(new HistoryStore(store.FilePath).Entries());
         Assert.Equal("auto", new HistoryStore(store.FilePath).Entries()[0].PresetId);
         Directory.Delete(folder, true);
@@ -236,6 +237,47 @@ public sealed class StorageTests
         Assert.True(Cleanup.EnforceSizeCap(root, 250_000) >= 1);
         Assert.False(Directory.Exists(folders[0]));
         Assert.True(Directory.Exists(folders[2]));
+        Directory.Delete(root, true);
+    }
+
+    [Fact]
+    public void SizeCapKeepsResultsThatAreStillShown()
+    {
+        var root = TestImages.Folder("CapKeep");
+        var store = new ResultStore(root);
+        var files = new List<string>();
+        for (var index = 0; index < 3; index++)
+        {
+            var file = store.Store(new byte[100_000], $@"C:\x\{index}.jpg", ImageKind.Jpeg);
+            Directory.SetCreationTimeUtc(Path.GetDirectoryName(file)!, DateTime.UtcNow.AddMinutes(index - 10));
+            files.Add(file);
+        }
+
+        Cleanup.EnforceSizeCap(root, 250_000, [files[0]]);
+
+        Assert.True(File.Exists(files[0]));
+        Assert.False(File.Exists(files[1]));
+        Directory.Delete(root, true);
+    }
+
+    [Fact]
+    public void SizeCapSparesCopiesThatAreStillBeingTakenIn()
+    {
+        var root = TestImages.Folder("CapSpare");
+        var store = new ResultStore(root);
+        var files = new List<string>();
+        for (var index = 0; index < 3; index++)
+        {
+            var file = store.Store(new byte[100_000], $@"C:\x\{index}.jpg", ImageKind.Jpeg);
+            Directory.SetCreationTimeUtc(Path.GetDirectoryName(file)!, DateTime.UtcNow.AddMinutes(index == 0 ? -30 : -1));
+            files.Add(file);
+        }
+
+        Cleanup.EnforceSizeCap(root, 150_000, spareNewerThan: TimeSpan.FromMinutes(10));
+
+        Assert.False(File.Exists(files[0]));
+        Assert.True(File.Exists(files[1]));
+        Assert.True(File.Exists(files[2]));
         Directory.Delete(root, true);
     }
 

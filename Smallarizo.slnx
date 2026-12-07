@@ -8,6 +8,7 @@
     <Project Path="src/Smallarizo.Core/Smallarizo.Core.csproj" />
     <Project Path="src/Smallarizo.Imaging/Smallarizo.Imaging.csproj" />
     <Project Path="src/Smallarizo.Pdf/Smallarizo.Pdf.csproj" />
+    <Project Path="src/Smallarizo.Sessions/Smallarizo.Sessions.csproj" />
     <Project Path="src/Smallarizo.Shell/Smallarizo.Shell.csproj" />
     <Project Path="src/Smallarizo.Storage/Smallarizo.Storage.csproj" />
   </Folder>
@@ -16,6 +17,7 @@
     <Project Path="tests/Smallarizo.Imaging.Tests/Smallarizo.Imaging.Tests.csproj" />
     <Project Path="tests/Smallarizo.Pdf.Tests/Smallarizo.Pdf.Tests.csproj" />
     <Project Path="tests/Smallarizo.Release.Tests/Smallarizo.Release.Tests.csproj" />
+    <Project Path="tests/Smallarizo.Sessions.Tests/Smallarizo.Sessions.Tests.csproj" />
     <Project Path="tests/Smallarizo.Shell.Tests/Smallarizo.Shell.Tests.csproj" />
     <Project Path="tests/Smallarizo.Storage.Tests/Smallarizo.Storage.Tests.csproj" />
   </Folder>

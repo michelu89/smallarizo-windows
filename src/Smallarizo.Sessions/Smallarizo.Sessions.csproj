@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>$(WindowsTarget)</TargetFramework>
+    <IsAotCompatible>true</IsAotCompatible>
+    <RootNamespace>Smallarizo.Sessions</RootNamespace>
+    <SupportedOSPlatformVersion>10.0.26100.0</SupportedOSPlatformVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Smallarizo.Storage\Smallarizo.Storage.csproj" />
+  </ItemGroup>
+</Project>

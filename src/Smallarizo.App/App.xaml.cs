@@ -19,7 +19,7 @@ public partial class App : Application
     TrayHost tray = null!;
     TrayWindow? trayWindow;
 
-    TrayWindow Tray => trayWindow ??= new TrayWindow(state, OpenSettings, Quit);
+    TrayWindow Tray => trayWindow ??= new TrayWindow(state, OpenSettings, () => _ = Quit());
     SettingsWindow? settingsWindow;
     ScreenshotWatcher watcher = null!;
     HotKeyChoice registeredHotKey = HotKeyChoice.Off;
@@ -108,7 +108,10 @@ public partial class App : Application
             AnimationsEnabled = Screens.AnimationsEnabled();
         };
         ApplyHotKey();
-        settings.Changed += () => Dispatcher.TryEnqueue(ApplyHotKey);
+        settings.Changed += key =>
+        {
+            if (key == nameof(AppSettings.HotKey)) Dispatcher.TryEnqueue(ApplyHotKey);
+        };
 
         watcher = new ScreenshotWatcher(state, Dispatcher);
         state.ScreenshotWatcher = watcher;
@@ -120,7 +123,7 @@ public partial class App : Application
         HandleActivation(AppInstance.GetCurrent().GetActivatedEventArgs(), false);
 #if SMZ_DIAGNOSTICS
         if (Array.IndexOf(launchArgs, "--quit-after-start") >= 0)
-            Dispatcher.RunAfter(TimeSpan.FromSeconds(3), Quit);
+            Dispatcher.RunAfter(TimeSpan.FromSeconds(3), () => _ = Quit());
 #endif
         Log.Write($"ready after {(DateTime.Now - System.Diagnostics.Process.GetCurrentProcess().StartTime).TotalMilliseconds:0} ms");
     }
@@ -157,10 +160,7 @@ public partial class App : Application
     {
         try
         {
-            Cleanup.RemoveResults();
-            Cleanup.RemoveResults(AppState.InboxRoot);
-            Cleanup.RemoveWorkFiles();
-            Cleanup.EnforceSizeCap();
+            Cleanup.Tidy();
         }
         catch (Exception exception) when (exception is IOException or UnauthorizedAccessException)
         {
@@ -206,14 +206,14 @@ public partial class App : Application
                 state.ChooseFoldersThenGoal();
                 break;
             case 3:
-                Quit();
+                _ = Quit();
                 break;
         }
     }
 
     void OpenSettings()
     {
-        settingsWindow ??= new SettingsWindow(state, Quit);
+        settingsWindow ??= new SettingsWindow(state, () => _ = Quit());
         settingsWindow.Show();
     }
 
@@ -270,9 +270,14 @@ public partial class App : Application
         }
     }
 
-    public static void Restart()
+    public static async Task Restart()
     {
-        if (Current is App app) app.Shutdown();
+        if (Current is App app)
+        {
+            app.Shutdown();
+            app.state.Cancel();
+            await app.state.Flush();
+        }
         var result = AppInstance.Restart("");
         Log.Write("restart: " + result);
         Environment.Exit(0);
@@ -286,11 +291,12 @@ public partial class App : Application
         tray.Dispose();
     }
 
-    void Quit()
+    async Task Quit()
     {
         Log.Write("quit");
         Shutdown();
         state.Cancel();
+        await state.Flush();
         settingsWindow?.Close();
         trayWindow?.Close();
         panel.Close();
