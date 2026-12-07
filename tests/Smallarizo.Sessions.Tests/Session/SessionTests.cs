@@ -3,22 +3,26 @@ using Smallarizo.Pdf;
 
 namespace Smallarizo.Sessions.Tests;
 
-public sealed partial class SessionTests : IDisposable
+public sealed partial class SessionTests : IAsyncLifetime
 {
     readonly string folder = Path.Combine(Path.GetTempPath(), "smz-session-tests", Guid.NewGuid().ToString());
     readonly TestSettings settings = new();
     readonly FakeEngine engine = new();
     readonly List<SessionNotice> notices = [];
+    readonly List<Session> sessions = [];
 
     public SessionTests() => Directory.CreateDirectory(folder);
 
-    public void Dispose()
+    public Task InitializeAsync() => Task.CompletedTask;
+
+    public async Task DisposeAsync()
     {
+        await Task.WhenAll(sessions.Select(s => s.Flush(TimeSpan.FromSeconds(10))));
         try
         {
             Directory.Delete(folder, true);
         }
-        catch (IOException)
+        catch (Exception exception) when (exception is IOException or UnauthorizedAccessException)
         {
         }
     }
@@ -47,8 +51,14 @@ public sealed partial class SessionTests : IDisposable
             };
             if (!realWriter) services = services with { SaveNextToOriginal = (result, _, suffix) => failSaves ? throw new IOException("full") : CopyBeside(result, suffix) };
         }
-        var session = new Session(settings, services) { RemovalDelay = TimeSpan.Zero };
+        var session = Track(new Session(settings, services) { RemovalDelay = TimeSpan.Zero });
         session.Notice += n => { lock (notices) notices.Add(n); };
+        return session;
+    }
+
+    Session Track(Session session)
+    {
+        sessions.Add(session);
         return session;
     }
 

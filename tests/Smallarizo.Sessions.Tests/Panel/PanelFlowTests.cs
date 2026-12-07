@@ -117,7 +117,7 @@ public sealed partial class SessionTests
     (PanelFlow Flow, string Pasted) FlowWithPastedCopy(out Session created)
     {
         var inbox = new InboxArea(Path.Combine(folder, "inbox"));
-        var session = new Session(settings, new SessionServices
+        var session = Track(new Session(settings, new SessionServices
         {
             Results = new ResultStore(Path.Combine(folder, "results")),
             History = new HistoryStore(Path.Combine(folder, "history.json")),
@@ -128,7 +128,7 @@ public sealed partial class SessionTests
             Engines = () => [engine],
             Intake = new FileIntake(new FakeProbe()),
         })
-        { RemovalDelay = TimeSpan.Zero };
+        { RemovalDelay = TimeSpan.Zero });
         created = session;
         var (flow, _) = NewFlow(session);
         var pasted = inbox.Import("pasted.jpg", File.ReadAllBytes(FakeJpeg("source.jpg")))!;

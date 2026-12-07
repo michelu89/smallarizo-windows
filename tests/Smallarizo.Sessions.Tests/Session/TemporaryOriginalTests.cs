@@ -4,7 +4,7 @@ public sealed partial class SessionTests
 {
     Session NewSessionWithInbox(string inbox)
     {
-        return new Session(settings, new SessionServices
+        return Track(new Session(settings, new SessionServices
         {
             Results = new ResultStore(Path.Combine(folder, "results")),
             History = new HistoryStore(Path.Combine(folder, "history.json")),
@@ -23,7 +23,7 @@ public sealed partial class SessionTests
             },
             IsTemporaryOriginal = path => TempAreas.IsTemporary(path, inbox),
         })
-        { RemovalDelay = TimeSpan.Zero };
+        { RemovalDelay = TimeSpan.Zero });
     }
 
     [Fact]

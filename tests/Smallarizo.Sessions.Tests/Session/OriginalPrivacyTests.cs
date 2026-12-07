@@ -15,7 +15,7 @@ public sealed class OriginalPrivacyTests : IDisposable
         {
             Directory.Delete(folder, true);
         }
-        catch (IOException)
+        catch (Exception exception) when (exception is IOException or UnauthorizedAccessException)
         {
         }
     }
