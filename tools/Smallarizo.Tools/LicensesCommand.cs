@@ -4,6 +4,7 @@ using System.Text.Encodings.Web;
 using System.Text.Json;
 using System.Text.Json.Nodes;
 using System.Text.RegularExpressions;
+using System.Xml.Linq;
 
 namespace Smallarizo.Tools;
 
@@ -86,7 +87,7 @@ static partial class LicensesCommand
         }
 
         entries.AddRange(RustCrates(Path.Combine(repoRoot, "Rust", "oxipng-ffi")));
-        entries.AddRange(DotNetComponents());
+        entries.AddRange(DotNetComponents(repoRoot));
 
         var array = new JsonArray();
         foreach (var entry in entries)
@@ -213,6 +214,10 @@ static partial class LicensesCommand
         Environment.GetEnvironmentVariable("NUGET_PACKAGES")
         ?? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".nuget", "packages");
 
+    static Dictionary<string, string> PackageVersions(string projectPath) =>
+        XDocument.Load(projectPath).Descendants("PackageReference")
+            .ToDictionary(p => p.Attribute("Include")!.Value, p => p.Attribute("Version")!.Value);
+
     static string PackageDirectory(string id, string? version = null)
     {
         var root = Path.Combine(NuGetRoot(), id);
@@ -221,8 +226,10 @@ static partial class LicensesCommand
         return Directory.GetDirectories(root).OrderBy(d => Version.TryParse(Path.GetFileName(d).Split('-')[0], out var v) ? v : new Version()).Last();
     }
 
-    static IEnumerable<Entry> DotNetComponents()
+    static IEnumerable<Entry> DotNetComponents(string repoRoot)
     {
+        var packages = PackageVersions(Path.Combine(repoRoot, "src", "Smallarizo.App", "Smallarizo.App.csproj"));
+
         var runtime = PackageDirectory("microsoft.netcore.app.runtime.win-x64");
         var runtimeVersion = Path.GetFileName(runtime);
         yield return new Entry(".NET Runtime", runtimeVersion, "MIT", ["Copyright (c) .NET Foundation and Contributors"],
@@ -235,14 +242,14 @@ static partial class LicensesCommand
         yield return new Entry("C#/WinRT and Windows SDK projection", Path.GetFileName(projection), "MIT", ["Copyright (c) Microsoft Corporation."],
             [new Section("license", null, "MIT License\n\nCopyright (c) Microsoft Corporation.\n\n" + Mit.Replace("\r\n", "\n"))]);
 
-        var cswin32 = PackageDirectory("microsoft.windows.cswin32", "0.3.371");
+        var cswin32 = PackageDirectory("microsoft.windows.cswin32", packages["Microsoft.Windows.CsWin32"]);
         yield return new Entry("CsWin32", Path.GetFileName(cswin32), "MIT", ["Copyright (c) Microsoft Corporation."],
         [
             new Section("license", null, "MIT License\n\nCopyright (c) Microsoft Corporation.\n\n" + Mit.Replace("\r\n", "\n")),
             new Section("notice", null, ReadText(cswin32, "NOTICE.txt")),
         ]);
 
-        var winui = PackageDirectory("microsoft.windowsappsdk.winui", "2.7.0");
+        var winui = PackageDirectory("microsoft.windowsappsdk.winui", packages["Microsoft.WindowsAppSDK.WinUI"]);
         yield return new Entry("Windows App SDK", Path.GetFileName(winui), "Microsoft Software License Terms", ["Copyright (c) Microsoft Corporation."],
         [
             new Section("license", null, ReadText(winui, "license.txt")),

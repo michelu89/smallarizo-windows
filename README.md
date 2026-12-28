@@ -37,7 +37,7 @@ This is the Windows version of [Smallarizo for macOS](https://github.com/michelu
 To build:
 
 - Visual Studio 2026 Build Tools with “Desktop development with C++” (MSVC x64 and ARM64) and the Windows SDK 10.0.26100
-- .NET SDK 11.0.100 (pinned in `global.json`)
+- .NET SDK 11.0.101 (pinned in `global.json`)
 - CMake, Ninja, NASM, Meson (`pip install meson`), Git
 - Rust 1.99.1 with the targets `x86_64-pc-windows-msvc` and `aarch64-pc-windows-msvc` (pinned in `rust-toolchain.toml`)
 
