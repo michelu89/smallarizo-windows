@@ -150,7 +150,7 @@
   },
   {
     "name": "qpdf",
-    "version": "12.4.2",
+    "version": "12.4.3",
     "license": "Apache-2.0",
     "copyright": [
       "Copyright (c) 2007-2011  Projet RNRT SAPHIR"
