@@ -682,7 +682,7 @@
   },
   {
     "name": "CsWin32",
-    "version": "0.3.371",
+    "version": "0.3.382",
     "license": "MIT",
     "copyright": [
       "Copyright (c) Microsoft Corporation."
@@ -702,7 +702,7 @@
   },
   {
     "name": "Windows App SDK",
-    "version": "2.7.0",
+    "version": "2.7.2",
     "license": "Microsoft Software License Terms",
     "copyright": [
       "Copyright (c) Microsoft Corporation."
